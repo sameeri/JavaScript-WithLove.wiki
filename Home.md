@@ -35,15 +35,25 @@ JavaScript is an amazing language. Small, simple, beautiful, powerful. We are go
 
 ### Native Constructors
 
-[Number]
-[String]
-[Boolean]
-[Object]
-[Array]
-[Function]
-[Error]
-[RegExp]
-[Math]
+[Number](Number)
+
+[String](String)
+
+[Boolean](Boolean)
+
+[Object](Object)
+
+[Array](Array)
+
+[Function](Function)
+
+[Error](Error)
+
+[RegExp](RegExp)
+
+[Date](Date)
+
+[Math](Math)
 
 Resources:
 ---------
