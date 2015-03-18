@@ -27,9 +27,9 @@ JavaScript is an amazing language. Small, simple, beautiful, powerful. We are go
 [Understanding Scope & the scope chain](Understanding-Scope)
 
 ### Patterns
-[Anti Patterns]
-[Coding/Language Patterns]
-[Design Patterns]
+[Anti Patterns](Anti-Patterns)
+[Coding/Language Patterns](Language-Patterns)
+[Design Patterns](Design-Patterns)
 
 ### Native Constructors
 
@@ -45,8 +45,8 @@ JavaScript is an amazing language. Small, simple, beautiful, powerful. We are go
 
 Resources:
 ---------
-[Books]
-[Guides]
-[Articles]
-[Tools]
+[Books](Books)
+[Guides](Guides)
+[Articles](Articles)
+[Tools](Tools)
 
