@@ -28,7 +28,9 @@ JavaScript is an amazing language. Small, simple, beautiful, powerful. We are go
 
 ### Patterns
 [Anti Patterns](Anti-Patterns)
+
 [Coding/Language Patterns](Language-Patterns)
+
 [Design Patterns](Design-Patterns)
 
 ### Native Constructors
@@ -46,7 +48,10 @@ JavaScript is an amazing language. Small, simple, beautiful, powerful. We are go
 Resources:
 ---------
 [Books](Books)
+
 [Guides](Guides)
+
 [Articles](Articles)
+
 [Tools](Tools)
 
