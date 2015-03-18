@@ -10,15 +10,15 @@ JavaScript is an amazing language. Small, simple, beautiful, powerful. We are go
 
 [Environment](Environment)
 
-[Creating Objects](Creating-Objects)
-
-[Literals](Literals)
-
 [Constructor Functions](Constructor-Functions)
 
 [Native Objects](Native-Objects)
 
 [Host Objects](Host-Objects)
+
+[Creating Objects](Creating-Objects)
+
+[Literals](Literals)
 
 [Working with Functions](Working-with-Functions)
 
