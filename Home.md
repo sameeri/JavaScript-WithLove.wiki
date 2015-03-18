@@ -57,6 +57,9 @@ JavaScript is an amazing language. Small, simple, beautiful, powerful. We are go
 
 Resources:
 ---------
+
+[ECMAScript](ECMAScript)
+
 [Books](Books)
 
 [Guides](Guides)
