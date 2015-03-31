@@ -1,6 +1,12 @@
 Welcome to the Code-JavaScript wiki!
 
-JavaScript is an amazing language. Small, simple, beautiful, powerful. We are going to discover the constructs of the language in here.
+JavaScript is an amazing language. 
+  * Small
+  * Simple
+  * Beautiful
+  * Powerful. 
+
+We are going to discover the various constructs of the language in here.
 
 [History](History)
 
