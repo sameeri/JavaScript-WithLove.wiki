@@ -38,6 +38,11 @@ Saibaba Vinayakaya Namaha!
   * Object Method
   * Lambda
 
+### Function as a scope provider
+  * Variable Object
+  * Hoisting
+  * Closures
+
 ### Commonly used terms 
   * Functor
   * Pure function
@@ -49,4 +54,3 @@ Saibaba Vinayakaya Namaha!
   * IIFE
   * SIAF
   * Inner functions
-  * Closures
