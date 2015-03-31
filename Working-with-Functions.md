@@ -48,4 +48,5 @@ Saibaba Vinayakaya Namaha!
   * Event Handler
   * IIFE
   * SIAF
-  
+  * Inner functions
+  * Closures
