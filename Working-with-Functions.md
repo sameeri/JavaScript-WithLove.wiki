@@ -42,6 +42,7 @@ Saibaba Vinayakaya Namaha!
   * Variable Object
   * Hoisting
   * Closures
+  * Scope chain
 
 ### Commonly used terms 
   * Functor
