@@ -1,14 +1,20 @@
 Saibaba Vinayakaya Namaha!
 ------- ------------------
 
-* Function Definition
+### Function Properties
+  * Code/Behavior
+  * Object
+  * Callable
+  * First-class
+  * Multipurpose
+
+### Function Definition
  * Function Declaration
  * Function Expression
      * Named
      * Unnamed (Anonymous)
 
-
-* Function Invocation
+### Function Invocation
   * Regular
   * As a method on an object
   * Recursive(calling itself)
@@ -16,6 +22,29 @@ Saibaba Vinayakaya Namaha!
   * Call, Apply
   * Bind
 
-* Function Properties
+### Function as Data
+  * Assignment
+    * Variable
+    * Object's property(method)
+    * Array Element
+  * Arguments
+  * Return Value
 
-* Function is Data
+### Function Multipurpose Uses/Applications
+  * Constructor
+  * Stand-alone function
+  * Higher Order function
+  * Data
+  * Object Method
+  * Lambda
+
+### Commonly used terms 
+  * Functor
+  * Pure function
+  * State-less function
+  * Predicate
+  * Comparator
+  * Callback Function
+  * Event Handler
+  * IIFE
+  
