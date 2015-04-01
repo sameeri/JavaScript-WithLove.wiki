@@ -54,4 +54,5 @@ Saibaba Vinayakaya Namaha!
   * Event Handler
   * IIFE
   * SIAF
-  * Inner functions
+  * Inner function
+  * Recursive function
