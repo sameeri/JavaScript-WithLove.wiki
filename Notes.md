@@ -20,4 +20,9 @@ Saibaba Vinayakaya Namaha!
 * A constructor function creates and returns an object.
 * When you invoke a function, the deafult return value is undefined.
 * When you invoke a function using the new keyword, the function takes on the role of a constructor function. It creates an empty object, and assigns to the this keyword and returns this. 
-* We can assign values to this and they will be present on the object being returned.
+* Inside the constructor function We can assign values to this and they will be present on the object being returned.
+* When we create objects with the new keyword, we are said to "instantiate" that particular kind of object. For example, a Book object, a Task object etc. 
+* So constructor functions are used to instantiate particular kinds of objects and we can create as many objects as we want. They operate as object factories in this case.
+* It's a good practice to Pascal case the constructor function's name.
+* What would happen if you created a function that meant to be a constructor function but it was invoked without the new keyword? This is a side-effect and has to be accounted for. The this keyword takes on a different object based on the inclusion of new or not. Depending on where it is defined, the this keyword will attach the properties. If it's a top level function, it will attach to the global object.
+
