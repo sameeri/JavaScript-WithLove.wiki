@@ -25,4 +25,13 @@ Saibaba Vinayakaya Namaha!
 * So constructor functions are used to instantiate particular kinds of objects and we can create as many objects as we want. They operate as object factories in this case.
 * It's a good practice to Pascal case the constructor function's name.
 * What would happen if you created a function that meant to be a constructor function but it was invoked without the new keyword? This is a side-effect and has to be accounted for. The this keyword takes on a different object based on the inclusion of new or not. Depending on where it is defined, the this keyword will attach the properties. If it's a top level function, it will attach to the global object.
-
+* Native constructor functions are Function(), Object(), Array(), String(), Number(), Boolean(), Error(), RegExp(), Date().
+* With the native constructors, we have shortcuts, called `literal` notations.
+* It's preferred to use the literal notations of the 
+* When you create String, Number, Boolean values with the new keyword, the values are complex.
+* When you use new, you are creating a complex value.
+* The literal way of creating strings, numbers, and booleans produces primitive values.
+* The typeof keyword can produce `string`, `number`, `boolean`, `function`, `object` and `undefined`.
+* If the object implements `call` then it's a function. Otherwise, it's an object.
+* Primitive string, boolean and number produces the correct typeof. If created with new, typeof a String() object yields an `object`.
+* http://www.ecma-international.org/ecma-262/5.1/#sec-11.4.3
