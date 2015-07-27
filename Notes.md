@@ -18,4 +18,6 @@ Saibaba Vinayakaya Namaha!
 * The native constructor functions define the types of the language.
 * You create complex objects when you use the constructor function pattern.
 * A constructor function creates and returns an object.
-
+* When you invoke a function, the deafult return value is undefined.
+* When you invoke a function using the new keyword, the function takes on the role of a constructor function. It creates an empty object, and assigns to the this keyword and returns this. 
+* We can assign values to this and they will be present on the object being returned.
