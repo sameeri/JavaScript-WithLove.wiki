@@ -14,6 +14,11 @@ Here is a reference of popular JS tools.
 
 * Angular
 
+#### Node http frameworks
+
+* Express
+* hapi
+
 #### Mobile application development
 
 * Ionic
