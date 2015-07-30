@@ -39,3 +39,5 @@ Saibaba Vinayakaya Namaha!
 * literals conceal the underlying process of using the new operator.
 * Primitive values such as 42, 'sameeri', true, false, null, undefined are irreducible. They are the most basic type of values. They are the lowest forms of information available in JS.
 * null and undefined are so basic and single valued that they do not need any special constructor functions.
+* Primitive values such as strings, numbers, booleans, are equal by value and copied by value.
+* Primitive values are wrapped as objects when used like objects. For example, true.toString()
