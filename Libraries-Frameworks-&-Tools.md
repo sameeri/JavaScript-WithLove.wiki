@@ -28,6 +28,18 @@ Here is a reference of popular JS tools.
 * Mocha
 * Jasmmine
 
+#### Stub/Spy/Mock libraries
+
+* sinon
+
+#### Assertion libraries
+
+* chai
+
+#### Validation libraries
+
+* Joi
+
 #### Test Runners
 
 * Karma
