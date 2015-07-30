@@ -1,16 +1,32 @@
 Here is a reference of popular JS tools.
 
 
-#### MVC frameworks
+#### Work with data
+
+* lodash
+* underscore
+
+#### Data visualization
+
+* D3
+
+#### Web MVC frameworks
 
 * Angular
 
-#### Testing frameworks
+#### Mobile application development
+
+* Ionic
+
+#### Unit testing frameworks
 
 * Mocha
 * Jasmmine
 
 #### Test Runners
+
+* Karma
+* Protractor
 
 #### Build tools
 
