@@ -26,7 +26,7 @@ Here is a reference of popular JS libraries, frameworks & tools. I have dabbled 
 #### Unit testing frameworks
 
 * Mocha
-* Jasmmine
+* Jasmine
 
 #### Stub/Spy/Mock libraries
 
@@ -54,3 +54,32 @@ Here is a reference of popular JS libraries, frameworks & tools. I have dabbled 
 
 * Yeoman
 * slush
+
+##### List 
+
+* gulp
+* slush
+* Yeoman
+* grunt
+* karma
+* mocha
+* chai
+* chai as promised
+* sinon
+* protractor
+* hapi
+* express
+* jquery
+* angular
+* ionic
+* Raphael
+* D3
+* undescore
+* lodash
+* loopback
+* rsvp
+* async
+* mongoose
+* jugglingdb
+* istanbul
+* plato
