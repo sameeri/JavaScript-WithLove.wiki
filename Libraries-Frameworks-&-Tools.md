@@ -1,4 +1,4 @@
-Here is a reference of popular JS libraries, frameworks & tools. I have dabbled with most of them. This is a discovery page.. :)
+Here is a reference of popular JS libraries, frameworks & tools. I have dabbled with some of them. This is a discovery page.. :)
 
 
 #### Work with data
