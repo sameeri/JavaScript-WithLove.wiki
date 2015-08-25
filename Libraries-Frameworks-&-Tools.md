@@ -54,6 +54,3 @@ Here is a reference of popular JS tools.
 
 * Yeoman
 * slush
-
-
-
