@@ -6,6 +6,7 @@
 >Hugs to you my friend!
 
 >Lots of Love & Best Wishes.
+
 >`JavaScript`  
 
 One day i received this letter. From "the" JavaScript. And it made me sooo happy! I thought only people loved me. But an expression of love from a language changed me. And i developed a heart for JavaScript.
