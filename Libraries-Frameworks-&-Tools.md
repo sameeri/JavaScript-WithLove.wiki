@@ -57,6 +57,7 @@ Here is a reference of popular JS libraries, frameworks & tools. I have dabbled 
 
 ##### List 
 
+* node
 * gulp
 * slush
 * Yeoman
@@ -85,3 +86,4 @@ Here is a reference of popular JS libraries, frameworks & tools. I have dabbled 
 * plato
 * Electron
 * react
+* meteor
