@@ -30,4 +30,8 @@ Saibaba Vinayakaya namaha!
 * [rsvp]
 * [bluebird]
 * [async]
+* [flux]
+* [react]
+* [browserify]
+* [webpack]
 
