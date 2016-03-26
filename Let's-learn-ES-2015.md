@@ -14,3 +14,4 @@ Saibaba Vinayakaya Namaha!
 * http://kangax.github.io/compat-table/es6/
 * https://egghead.io/technologies/es6
 * https://www.codeschool.com/courses/es2015-the-shape-of-javascript-to-come
+* https://nodejs.org/en/docs/es6/
