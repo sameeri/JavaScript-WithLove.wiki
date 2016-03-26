@@ -2,8 +2,10 @@ Saibaba Vinayakaya Namaha!
 ------- -----------------
 
 `let` the learning begin! :)
+
 #### Resources
 
+* http://exploringjs.com/es6/
 * http://learnharmony.org
 * https://github.com/ericdouglas/ES6-Learning
 * http://www.ecma-international.org/ecma-262/6.0/
