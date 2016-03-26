@@ -1,7 +1,9 @@
 Saibaba Vinayakaya Namaha!
 ------- -----------------
 
-`let` the learning begin! :)
+```js
+let us = 'learn ES6';
+```
 
 #### Resources
 
