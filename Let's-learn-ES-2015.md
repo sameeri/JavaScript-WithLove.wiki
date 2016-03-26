@@ -1,0 +1,14 @@
+Saibaba Vinayakaya Namaha!
+------- -----------------
+
+`let` the learning begin! :)
+#### Resources
+
+* http://learnharmony.org
+* https://github.com/ericdouglas/ES6-Learning
+* http://www.ecma-international.org/ecma-262/6.0/
+* http://es6katas.org/
+* https://babeljs.io/docs/learn-es2015/
+* http://kangax.github.io/compat-table/es6/
+* https://egghead.io/technologies/es6
+* https://www.codeschool.com/courses/es2015-the-shape-of-javascript-to-come
