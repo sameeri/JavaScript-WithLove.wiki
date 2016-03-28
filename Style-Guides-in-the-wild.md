@@ -13,7 +13,9 @@ To facilitate reading & understanding code, teams adopt style guides. What shoul
 
 Code reviews would then be minimal. Code reviews should be minimal. Relentless following of the style guide helps. Style guides do not solve any problems. They just facilitate work done, to be a little better.
 
-This is so evident if you look at the various style guides that organizations and teams have adopted to be better. The question that a team needs to ask itself is how do i want my code to look? This might not be so important for the business you are supporting, but if you are passionate and love what you and your team does, and you love what you do, then you care.
+The question that a team needs to ask itself is how do i want my code to look? This might not be so important for the business you are supporting, but if you are passionate and love what you and your team does, and you love what you do, then you care.
+
+This is so evident if you look at the various style guides that organizations and teams have adopted to be better. :)
 
 * [npm](https://docs.npmjs.com/misc/coding-style)
  
