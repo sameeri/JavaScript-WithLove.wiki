@@ -17,11 +17,13 @@ The question that a team needs to ask itself is how do i want my code to look? T
 
 This is so evident if you look at the various style guides that organizations and teams have adopted to be better. :)
 
+* [Idiomatic.js](https://github.com/rwaldron/idiomatic.js)
 * [airbnb](https://github.com/airbnb/javascript)
 * [Google](https://google.github.io/styleguide/javascriptguide.xml)
 * [npm](https://docs.npmjs.com/misc/coding-style)
 * [hapi.js](http://hapijs.com/styleguide)
 * [jQuery](https://contribute.jquery.org/style-guide/js/)
-* [Wordpress](https://make.wordpress.org/core/handbook/best-practices/coding-standards/javascript/)
+* [WordPress](https://make.wordpress.org/core/handbook/best-practices/coding-standards/javascript/)
  
+
 
