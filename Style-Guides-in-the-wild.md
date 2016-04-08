@@ -17,6 +17,8 @@ The question that a team needs to ask itself is how do i want my code to look? T
 
 This is so evident if you look at the various style guides that organizations and teams have adopted to be better. :)
 
+### In the Wild...
+
 * [Idiomatic.js](https://github.com/rwaldron/idiomatic.js)
 * [airbnb](https://github.com/airbnb/javascript)
 * [Google](https://google.github.io/styleguide/javascriptguide.xml)
