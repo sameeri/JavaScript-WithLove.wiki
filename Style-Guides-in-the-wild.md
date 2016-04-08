@@ -11,7 +11,7 @@ But if you are working in a team or maintain a certain open source library or co
 
 To facilitate reading & understanding code, teams adopt style guides. What should and should not be done, when writing code. This is so very important to understand and follow. If a team cannot follow simple workflow and style guides it is irrelevant what the team is doing. The basic idea behind style guides is minimize the effort in reading code. One should only be interested in the business proposition or value or the flow of the algorithm and what it attempts to solve. Period. It also demonstrates that the developers care. They care about their code and the code around them.
 
-Code reviews would then be minimal. Code reviews should be minimal. Relentless following of the style guide helps. Style guides do not solve any problems. They just facilitate work done, to be a little better.
+Code reviews would then be minimal. Code reviews should be minimal. When i say minimal, code reviews should not involve discussions about style and how code has been structured. Rather, it should be about the behavior and the intent of the code. Relentless following of the style guide helps. Style guides do not solve any problems. They just facilitate work done, to be a little better.
 
 The question that a team needs to ask itself is how do i want my code to look? This might not be so important for the business you are supporting, but if you are passionate and love what you and your team does, and you love what you do, then you care.
 
