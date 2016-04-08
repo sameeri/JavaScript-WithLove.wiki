@@ -15,9 +15,11 @@ Code reviews would then be minimal. Code reviews should be minimal. When i say m
 
 The question that a team needs to ask itself is how do i want my code to look? This might not be so important for the business you are supporting, but if you are passionate and love what you and your team does, and you love what you do, then you care.
 
+### In the Wild...
+
 This is so evident if you look at the various style guides that organizations and teams have adopted to be better. :)
 
-### In the Wild...
+Looking at a vast collection of guides will help us in thinking about our code better, and we can compare, contrast.
 
 * [Idiomatic.js](https://github.com/rwaldron/idiomatic.js)
 * [airbnb](https://github.com/airbnb/javascript)
@@ -27,5 +29,7 @@ This is so evident if you look at the various style guides that organizations an
 * [jQuery](https://contribute.jquery.org/style-guide/js/)
 * [WordPress](https://make.wordpress.org/core/handbook/best-practices/coding-standards/javascript/)
  
+### Other People's thoughts on Style Guides 
 
+[Addy Osmani's thoughts on Style guides](http://addyosmani.com/blog/javascript-style-guides-and-beautifiers/)
 
