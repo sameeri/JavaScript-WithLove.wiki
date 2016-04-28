@@ -49,7 +49,7 @@ Let's just check the workflow!
 * Now, she has choices.
 * She can use your solution and fix the issue in her code.
 * Or she can meditate and come up with a better solution.
-* Everyone is happy! And there is peace & harmony again. All over.
+* Everyone is happy! And there is peace & harmony again. All over. Life is beautiful!
 
 As we can see with code reuse using a package manager, you form dependencies on other people's code. And that introduces a communication chain. Most npm packages are open source. They are hosted repositories on Github. Together with Github & it's issue system, this communication channel is very elegant. And hence you see the enormous amounts of reusable code published to npm. The ecosystem that has developed for JavaScript, with the introduction of node and npm in the last 7 years is a great accomplishment. 
 
