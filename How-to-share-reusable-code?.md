@@ -10,6 +10,8 @@ When there was no node and no npm, when JavaScript was running only in the brows
 
 In the days of yore, people trying to make a page dynamic had to write JavaScript. And probably they would just find something on the internet and just use that. If the code was not correct, or had bugs, then there was no way to know if that had been fixed in the original source or who to approach to correct it. Either you had to find something entirely new that solved your particular problem or modify the code that had been copied over. May look unclean. But that was how it was!
 
+And then i started thinking more...
+
 A complex problem can probably be decomposed in to smaller problems. And hopefully these smaller problems are simple enough and generic enough that you could completely reuse the solution you have arrived at. It might be easy to code this solution up and also test it. An aggregation of such solutions maybe could then turn into a library of solutions. Imagine many such libraries of solutions, grouped by context.
 
 The next time we look at a problem, it might immediately hit us "Oh yeah! We solved this.. there. Let's go reuse this". That's terrific. And then a brilliant idea hits you "Can i share all my beautiful code with the world?"
