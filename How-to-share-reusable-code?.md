@@ -12,7 +12,11 @@ In the days of yore, people trying to make a page dynamic had to write JavaScrip
 
 And then i started thinking more...
 
-A complex problem can probably be decomposed in to smaller problems. And hopefully these smaller problems are simple enough and generic enough that you could completely reuse the solution you have arrived at. It might be easy to code this solution up and also test it. An aggregation of such solutions maybe could then turn into a library of solutions. Imagine many such libraries of solutions, grouped by context. But of course, we do not need to. They can be just a little thing that solves one problem and does it well. 
+A complex problem can probably be decomposed in to smaller problems. And hopefully these smaller problems are simple enough and generic enough that you could completely reuse the solution you have arrived at. It might be easy to code this solution up and also test it. An aggregation of such solutions maybe could then turn into a library of solutions. Imagine many such libraries of solutions, grouped by context. But of course, we do not need to. They can be just a little thing that solves one problem and does it well. As i had observed today, npm says.
+
+> What can you make with 250,000 building blocks?
+
+`Building blocks` are a great way to look at how to organize a solution. You decompose a problem and solve tiny pieces of it. Well, of course, if someone else has solved it, then that's neat. Just use that. 
 
 The next time we look at a problem, it might immediately hit us "Oh yeah! We solved this.. there. Let's go reuse this". That's terrific. And then a brilliant idea hits you "Can i share all my beautiful code with the world?"
 
@@ -53,7 +57,5 @@ Let's just check the workflow!
 
 As we can see with code reuse using a package manager, you form dependencies on other people's code. And that introduces a communication chain. Most npm packages are open source. They are hosted repositories on Github. Together with Github & it's issue system, this communication channel is very elegant. And hence you see the enormous amounts of reusable code published to npm. The ecosystem that has developed for JavaScript, with the introduction of node and npm in the last 7 years is a great accomplishment. 
 
-
-
-
+One common thing i have observed among engineers/developers, they try to solve the same problem over and over again. Instead of stopping for a second and paying thought/attention to the problem at hand. Also they tend to have discussions and lengthy arguments. And these repeat. Engineers should have a toolbelt. Add stuff to the toolbelt. Choose the tool that is necessary for solving a problem and move on in life. 
 
