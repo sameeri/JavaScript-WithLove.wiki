@@ -12,7 +12,7 @@ In the days of yore, people trying to make a page dynamic had to write JavaScrip
 
 And then i started thinking more...
 
-A complex problem can probably be decomposed in to smaller problems. And hopefully these smaller problems are simple enough and generic enough that you could completely reuse the solution you have arrived at. It might be easy to code this solution up and also test it. An aggregation of such solutions maybe could then turn into a library of solutions. Imagine many such libraries of solutions, grouped by context.
+A complex problem can probably be decomposed in to smaller problems. And hopefully these smaller problems are simple enough and generic enough that you could completely reuse the solution you have arrived at. It might be easy to code this solution up and also test it. An aggregation of such solutions maybe could then turn into a library of solutions. Imagine many such libraries of solutions, grouped by context. But of course, we do not need to. They can be just a little thing that solves one problem and does it well. 
 
 The next time we look at a problem, it might immediately hit us "Oh yeah! We solved this.. there. Let's go reuse this". That's terrific. And then a brilliant idea hits you "Can i share all my beautiful code with the world?"
 
