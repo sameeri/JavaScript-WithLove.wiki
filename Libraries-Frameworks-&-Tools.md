@@ -87,3 +87,6 @@ Here is a reference of popular JS libraries, frameworks & tools. I have dabbled 
 * Electron
 * react
 * meteor
+* flux
+* redux
+
