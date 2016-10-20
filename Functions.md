@@ -33,6 +33,9 @@ Data is just `values`. You can imagine different kinds of data, but it all boils
 * Number
 * String
 * Boolean
+
+and the two distinct values
+
 * null 
 * undefined
 
