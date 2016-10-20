@@ -51,8 +51,73 @@ The construct that lets you define such a thing would be:
 In your program you can choose your values. How a programmer chooses his/her values, what he intends to do with them
 and how he organizes his data is all up to him & her.
 
-### The Von-Nuemann model
+### Values
 
-All modern day computers 
+Values in the program can be one off, or can be named.
+
+For example, the code blocks
+
+```js
+2 * 9
+```
+
+```js
+var x = "sameeri"
+```
+
+```js
+const pi = 3.142
+```
+
+represent three kinds of values.
+
+Firstly,
+
+* 2, 9 are values.
+* They are used in an expression form
+* If you want to use these values somewhere else, in the program, you would have to type 2, 9 again.
+
+In the second case, 
+
+* `x` denotes and represents the value "sameeri".
+* `x` is a container/a bag/ a room/ a bin/ a box.
+* It can hold stuff.
+* To put something into this container, we use the `=`.
+* `=` is an `assignment operator` construct.
+* Currently this contains a `string` value.
+* But later in the program it might change, it might not.
+* You can reference the value "sameeri" in any part of the program by using x.
+* At any point of time, we could ask "oh! what is the value of x, here?"
+* One can re-assign something else to x, such as `x=21`.
+* That removes the value "sameeri" and puts a new value 21 into this container.
+
+In case #3,
+
+* `pi` is also a container.
+* You can put values in it. 
+* You put only one value it it. 
+* You put the value, and lock the container, throw the key away.
+* No one can put anything else. The key is lost.
 
 
+#### Assignment
+
+The intent of saying 
+
+> I want to store this value in this container.
+
+is called `Assignment`.
+
+Assignment of values is a key operation in programs.
+
+In JavaScript, this intent can be expressed by a single character, `=`.
+
+This is a binary operator, that is, it needs two things to correctly operate.
+
+named containers help you in repeating/reusing these values in programs.
+
+ 
+
+
+
+ 
