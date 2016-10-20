@@ -34,4 +34,5 @@ Saibaba Vinayakaya namaha!
 * [react]
 * [browserify]
 * [webpack]
+* [Sequelize]
 
