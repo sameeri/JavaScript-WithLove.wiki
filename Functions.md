@@ -8,7 +8,7 @@ To understand this, we need to discuss programming and programs.
 
 #### Programming
 
-It is the act of `describing an intent` on how to solve the `problem` at hand.
+It is the act of `describing an intent` on how to `solve the problem` at hand.
 
 This is usually done using a `programming language`.
 
