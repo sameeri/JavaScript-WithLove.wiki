@@ -172,7 +172,11 @@ All event oriented systems have the same pattern.
 
 The browser implements this paradigm. This thought process.
 
-We learn JavaScript in the context of web applications.
+We learn JavaScript in the context of web applications. 
+
+In the context of the browser.
+
+And that of Node.
 
 So we think that JavaScript is 'Event Oriented'.
 
@@ -186,7 +190,34 @@ It is just a language. A tool to describe intent. It has a few building blocks t
 
 The language features. And how it thinks about its constructs. Nothing more. Nothing less.
 
-### Why is it so important to make this distinction and 
+### Why is it so important to make this distinction and talk about systems?
+
+An 'Event oriented system' is a thought process.
+
+It brings in the question -> How do we think about this system?
+
+The browser, node are environments that force us to think in such terms.
+
+They implement this thought process.
+
+A language on the other hand is a tool. A utility. To express intent.
+
+It is important to separate environments, paradigms & the tools to build programs.
+
+So that we understand everything separately. And then everything working together.
+
+This makes us learn other languages. And become polyglots.
+
+This make us think about Systems. About Architecture. About Environments. About Responsibilities.
+
+And we develop other systems. Better.
+
+And use other languages. Better.
+
+And think. Better.
+
+With Love,
+JavaScript
 
 
 
