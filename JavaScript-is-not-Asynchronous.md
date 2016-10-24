@@ -4,6 +4,8 @@ Being synchronous/asynchronous is a matter of program behavior. It depends on th
 
 What does the even mean?
 
+Well, lets look at some things and revisit this.
+
 ### What is JavaScript?
 
 JavaScript is a language.
@@ -178,6 +180,8 @@ All event oriented systems have the same pattern.
 
 The browser implements this paradigm. This thought process.
 
+### Synchronous/Asynchronous => Program behavior
+
 We learn JavaScript in the context of web applications. 
 
 In the context of the browser.
@@ -195,6 +199,10 @@ But it is not.
 It is just a language. A tool to describe intent. It has a few building blocks to construct programs.
 
 The language features. And how it thinks about its constructs. Nothing more. Nothing less.
+
+The nature of a program and the behavior of the program is attributed to its execution environment.
+
+Thus asynchronous/synchronous execution becomes a characteristic of the program's behavior and the environment and how it is modeled.
 
 ### Why is it so important to make this distinction and talk about systems?
 
@@ -222,8 +230,10 @@ And use other languages. Better.
 
 And think. Better.
 
+Hope this makes you, dear developer, appreciative of many things. And helps you understand things.
+
 With Love,
 JavaScript
 
-
+PS: This is based on interactions with my friend. JavaScript. Whom i love so! 
 
