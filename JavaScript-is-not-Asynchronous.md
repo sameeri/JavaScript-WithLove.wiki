@@ -1,4 +1,10 @@
-Being synchronous/asynchronous is a matter of program behavior.
+### Introduction
+
+Being synchronous/asynchronous is a matter of program behavior. It depends on the context & the environment.
+
+What does the even mean?
+
+### What is JavaScript?
 
 JavaScript is a language.
 
