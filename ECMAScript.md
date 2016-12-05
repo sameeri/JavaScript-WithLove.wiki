@@ -111,6 +111,20 @@ The standard body did not use either name `JavaScript` or `JScript`.
 
 They understood that both of these were implementations.
 
+This is the common understanding among the developers. 
+
+That Netscape created a proprietary language, Microsoft stole their idea and they rushed to a standards body.
+
+But in all true honesty, Netscape had a vision from the start.
+
+They introduced JavaScript to the world as an 
+
+> Open, Cross-Platform, Object Scripting language
+
+We can grasp their intentions from a press release dated December 4, 1995 (21 years to this day).
+
+> "Netscape and Sun plan to propose JavaScript to the W3 Consortium (W3C) and the Internet Engineering Task Force (IETF) as an open Internet scripting language standard. JavaScript will be an open, freely licensed proposed standard available to the entire Internet community. Existing Sun Java licensees will receive a license to JavaScript. In addition, Sun and Netscape intend to make a source code reference implementation of JavaScript available for royalty-free licensing, further encouraging its adoption as a standard in a wide variety of products."
+
 And chose the name `ECMAScript` in the view of interests of both the parties.
 
 They chalked out drafts and created a technical document.
@@ -132,6 +146,18 @@ IEEE has a standards committee and all the standards introduced by them can be f
 The IETF seeks to standardize all things related to Internet and its architecture.
 
 The body ECMA, though it started out in Europe is now an international organization. ECMA International.
+
+Since it is just people, it is good to see them in person. 
+
+One can find all the beautiful faces of the past presidents at https://www.ecma-international.org/memento/history.htm
+
+As JavaScript was nurtured by people, and interest developed among the masses and people learnt of its simplicity and its sophistication, people put more efforts to bring in elegance and clean features in to this standard.
+
+The language standard continued to evolve with time and that manifested in editions of the standard.
+
+Editions 3 and 5 being most prominent.
+
+
 
 
 
