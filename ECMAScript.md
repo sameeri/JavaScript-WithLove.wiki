@@ -196,6 +196,14 @@ It is also interesting that he observed that people might not adopt the letters 
 
 But quite the contrary, ES is now a part of the JavaScript developer's vocab.
 
+Brendan Eich sends a welcome letter introducing the ES4 discussion list in 
+
+https://mail.mozilla.org/pipermail/es-discuss/2006-June/003436.html
+
+All ideas & words exchanged between the group can be found at the Mozilla ES discuss archives.
+
+https://mail.mozilla.org/pipermail/es-discuss/
+
 With Love,
 Sameeri
 
