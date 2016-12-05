@@ -157,8 +157,33 @@ The language standard continued to evolve with time and that manifested in editi
 
 Editions 3 and 5 being most prominent.
 
+Today, people talk about ECMAScript. They write about it.
 
+A once "disease-like" word, is now seen with reverence.
 
+People who use the word `ECMAScript` or its short version `ES` are perceived as `cool`.
 
+The most important thing we can learn from the history is by making keen observations.
+
+* Language
+* Language design
+* Language paradigms
+* Language execution
+
+and
+
+* Language implementation
+* Language standardization
+
+Other things are a matter of time.
+
+Time shows the true value of these ideas.
+
+Time and people.
+
+With Love,
+Sameeri
+
+PS: In constant love & admiration of my friend JavaScript. With sincerest thanks to the continuous efforts of people, and their love for my friend. 
 
  
