@@ -125,6 +125,10 @@ We can grasp their intentions from a press release dated December 4, 1995 (21 ye
 
 > "Netscape and Sun plan to propose JavaScript to the W3 Consortium (W3C) and the Internet Engineering Task Force (IETF) as an open Internet scripting language standard. JavaScript will be an open, freely licensed proposed standard available to the entire Internet community. Existing Sun Java licensees will receive a license to JavaScript. In addition, Sun and Netscape intend to make a source code reference implementation of JavaScript available for royalty-free licensing, further encouraging its adoption as a standard in a wide variety of products."
 
+Another press release that highlights this vision is :
+
+https://web.archive.org/web/19981203070212/http://cgi.netscape.com/newsref/pr/newsrelease289.html
+
 Anyhow, ECMA chose the name `ECMAScript` in the view of interests of both the parties.
 
 They chalked out drafts and created a technical document.
