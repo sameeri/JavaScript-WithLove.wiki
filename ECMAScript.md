@@ -181,6 +181,21 @@ Time shows the true value of these ideas.
 
 Time and people.
 
+People take time to understand something.
+
+### More History
+
+The "someone" who described the sound of the word "ECMAScript" as a skin disease is Brendan Eich himself.
+
+His words can be found at in his reply to an email: 
+https://mail.mozilla.org/pipermail/es-discuss/2006-October/000133.html 
+
+> "Some insist on using .es, but .es is not likely to become popular. ECMAScript was always an unwanted trade name that sounds like a skin disease."
+
+It is also interesting that he observed that people might not adopt the letters "ES".
+
+But quite the contrary, ES is now a part of the JavaScript developer's vocab.
+
 With Love,
 Sameeri
 
