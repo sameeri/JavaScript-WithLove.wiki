@@ -142,3 +142,19 @@ This Standard defines the ECMAScript scripting language.
 * Unlike class-based object languages, properties can be added to objects dynamically by assigning values to them. 
 * That is, constructors are not required to name or assign values to all or any of the constructed object’s properties. 
 * In the above diagram, one could add a new shared property for cf1, cf2, cf3, cf4, and cf5 by assigning a new value to the property in CFp.
+
+### 4.2.2 The Strict Variant of ECMAScript
+
+* The ECMAScript Language recognizes the possibility that some users of the language may wish to restrict their usage of some features available in the language. 
+* They might do so in the interests of security, to avoid what they consider to be error-prone features, to get enhanced error checking, or for other reasons of their choosing. 
+* In support of this possibility, ECMAScript defines a strict variant of the language. 
+* The strict variant of the language excludes some specific syntactic and semantic features of the regular ECMAScript language and modifies the detailed semantics of some features. 
+* The strict variant also specifies additional error conditions that must be reported by throwing error exceptions in situations that are not specified as errors by the non-strict form of the language.
+* The strict variant of ECMAScript is commonly referred to as the strict mode of the language. 
+* Strict mode selection and use of the strict mode syntax and semantics of ECMAScript is explicitly made at the level of individual ECMAScript code units. 
+* Because strict mode is selected at the level of a syntactic code unit, strict mode only imposes restrictions that have local effect within such a code unit. 
+* Strict mode does not restrict or modify any aspect of the ECMAScript semantics that must operate consistently across multiple code units. 
+* A complete ECMAScript program may be composed for both strict mode and non-strict mode ECMAScript code units. 
+* In this case, strict mode only applies when actually executing code that is defined within a strict mode code unit.
+* In order to conform to this specification, an ECMAScript implementation must implement both the full unrestricted ECMAScript language and the strict mode variant of the ECMAScript language as defined by this specification. 
+* In addition, an implementation must support the combination of unrestricted and strict mode code units into a single composite program.
