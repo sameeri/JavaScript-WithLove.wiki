@@ -97,3 +97,20 @@ This Standard defines the ECMAScript scripting language.
 * By using browser-side and server-side scripting together, it is possible to distribute computation between the client and server while providing a customised user interface for a Web-based application.
 * Each Web browser and server that supports ECMAScript supplies its own host environment, completing the ECMAScript execution environment.
 
+### 4.2 Language Overview
+
+* The following is an informal overview of ECMAScript—not all parts of the language are described. 
+* This overview is not part of the standard proper.
+
+* ECMAScript is object-based: basic language and host facilities are provided by objects, and an ECMAScript program is a cluster of communicating objects. 
+* An ECMAScript object is a collection of properties each with zero or more attributes that determine how each property can be used—for example, when the Writable attribute for a property is set to false, any attempt by executed ECMAScript code to change the value of the property fails. 
+* Properties are containers that hold other objects, primitive values, or functions. 
+* A primitive value is a member of one of the following built-in types: Undefined, Null, Boolean, Number, and String; an object is a member of the remaining built-in type Object; and a function is a callable object. 
+* A function that is associated with an object via a property is a method.
+* ECMAScript defines a collection of built-in objects that round out the definition of ECMAScript entities. 
+* These built-in objects include the global object, the Object object, the Function object, the Array object, the String object, the Boolean object, the Number object, the Math object, the Date object, the RegExp object, the JSON object, and the Error objects Error, EvalError, RangeError, ReferenceError, SyntaxError, TypeError and URIError.
+* ECMAScript also defines a set of built-in operators. 
+* ECMAScript operators include various unary operations, multiplicative operators, additive operators, bitwise shift operators, relational operators, equality operators, binary bitwise operators, binary logical operators, assignment operators, and the comma operator.
+* ECMAScript syntax intentionally resembles Java syntax. 
+* ECMAScript syntax is relaxed to enable it to serve as an easy-to-use scripting language. 
+* For example, a variable is not required to have its type declared nor are types associated with properties, and defined functions are not required to have their declarations appear textually before calls to them.
