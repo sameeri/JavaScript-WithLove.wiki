@@ -7,7 +7,7 @@ PS: For me, on a personal note, i wanted a list, to review, now & then.Hence, th
 
 Everyone is encouraged to read the spec and gain as much insight from it as they can.
 
-### Introduction
+## Introduction
 
 * This ECMA Standard is based on several originating technologies, the most well know being JavaScript(NetScape) and JScipt(Microsoft).
 * The language was invented by Brendan Eich at Netscape and first appeared in that company’s Navigator 2.0 browser. 
@@ -41,3 +41,48 @@ Everyone is encouraged to read the spec and gain as much insight from it as they
 * ECMAScript is a vibrant language and the evolution of the language is not complete. 
 * Significant technical enhancement will continue with future editions of this specification.
 * This Ecma Standard has been adopted by the General Assembly of June 2011.
+
+## ECMAScript Language Specification
+
+### 1 Scope
+
+This Standard defines the ECMAScript scripting language.
+
+### 2 Conformance
+
+* A conforming implementation of ECMAScript must provide and support all the types, values, objects, properties, functions, and program syntax and semantics described in this specification.
+* A conforming implementation of this Standard shall interpret characters in conformance with the Unicode Standard, Version 3.0 or later and ISO/IEC 10646-1 with either UCS-2 or UTF-16 as the adopted encoding form, implementation level 3. If the adopted ISO/IEC 10646-1 subset is not otherwise specified, it is presumed to be the BMP subset, collection 300. If the adopted encoding form is not otherwise specified, it presumed to be the UTF-16 encoding form.
+* A conforming implementation of ECMAScript is permitted to provide additional types, values, objects, properties, and functions beyond those described in this specification. 
+* In particular, a conforming implementation of ECMAScript is permitted to provide properties not described in this specification, and values for those properties, for objects that are described in this specification.
+* A conforming implementation of ECMAScript is permitted to support program and regular expression syntax not described in this specification. 
+* In particular, a conforming implementation of ECMAScript is permitted to support program syntax that makes use of the “future reserved words” listed in 7.6.1.2 of this specification.
+
+### 3 Normative references
+
+* The following referenced documents are indispensable for the application of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments) applies.
+
+ * ISO/IEC 9899:1996, Programming Languages – C, including amendment 1 and technical corrigenda 1 and 2
+
+* ISO/IEC 10646-1:1993, Information Technology – Universal Multiple-Octet Coded Character Set (UCS) plus its amendments and corrigenda
+
+### 4 Overview
+
+* This section contains a non-normative overview of the ECMAScript language.
+
+* ECMAScript is an object-oriented programming language for performing computations and manipulating computational objects within a host environment. 
+* ECMAScript as defined here is not intended to be computationally self-sufficient; indeed, there are no provisions in this specification for input of external data or output of computed results. 
+* Instead, it is expected that the computational environment of an ECMAScript program will provide not only the objects and other facilities described in this specification but also certain environment-specific host objects, whose description and behaviour are beyond the scope of this specification except to indicate that they may provide certain properties that can be accessed and certain functions that can be called from an ECMAScript program.
+* A scripting language is a programming language that is used to manipulate, customise, and automate the facilities of an existing system. 
+* In such systems, useful functionality is already available through a user interface, and the scripting language is a mechanism for exposing that functionality to program control. 
+* In this way, the existing system is said to provide a host environment of objects and facilities, which completes the capabilities of the scripting language. 
+* A scripting language is intended for use by both professional and non-professional programmers.
+* ECMAScript was originally designed to be a Web scripting language, providing a mechanism to enliven Web pages in browsers and to perform server computation as part of a Web-based client-server architecture. 
+* ECMAScript can provide core scripting capabilities for a variety of host environments, and therefore the core scripting language is specified in this document apart from any particular host environment.
+
+* Some of the facilities of ECMAScript are similar to those used in other programming languages; in particular Java™, Self, and Scheme as described in:
+
+ * Gosling, James, Bill Joy and Guy Steele. The Java™ Language Specification. Addison Wesley Publishing Co., 1996.
+
+ * Ungar, David, and Smith, Randall B. Self: The Power of Simplicity. OOPSLA '87 Conference Proceedings, pp. 227–241, Orlando, FL, October 1987.
+
+ * IEEE Standard for the Scheme Programming Language. IEEE Std 1178-1990.
