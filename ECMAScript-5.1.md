@@ -114,3 +114,15 @@ This Standard defines the ECMAScript scripting language.
 * ECMAScript syntax intentionally resembles Java syntax. 
 * ECMAScript syntax is relaxed to enable it to serve as an easy-to-use scripting language. 
 * For example, a variable is not required to have its type declared nor are types associated with properties, and defined functions are not required to have their declarations appear textually before calls to them.
+
+### 4.2.1 Objects
+
+* ECMAScript does not use classes such as those in C++, Smalltalk, or Java. 
+* Instead objects may be created in various ways including via a literal notation or via constructors which create objects and then execute code that initialises all or part of them by assigning initial values to their properties. 
+* Each constructor is a function that has a property named “prototype” that is used to implement prototype-based inheritance and shared properties. 
+* Objects are created by using constructors in new expressions; for example, new Date(2009,11) creates a new Date object. * Invoking a constructor without using new has consequences that depend on the constructor. 
+* For example, Date() produces a string representation of the current date and time rather than an object.
+* Every object created by a constructor has an implicit reference (called the object’s prototype) to the value of its constructor’s “prototype” property. 
+* Furthermore, a prototype may have a non-null implicit reference to its prototype, and so on; this is called the prototype chain. 
+* When a reference is made to a property in an object, that reference is to the property of that name in the first object in the prototype chain that contains a property of that name. 
+* In other words, first the object mentioned directly is examined for such a property; if that object contains the named property, that is the property to which the reference refers; if that object does not contain the named property, the prototype for that object is examined next; and so on.
