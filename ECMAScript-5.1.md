@@ -3,7 +3,7 @@ Saibaba Vinayakaya Namaha! Saraswati devi
 
 People shy away from reading specification documents. This is just a bullet pointed list of the contents of some sections of the ECMAScript 5.1 available at http://www.ecma-international.org/ecma-262/5.1/
 
-PS: For me, on a personal note, i wanted a list, to review, now & then.Hence, this is not verbatim. It has only the key points i wanted.
+PS: For me, on a personal note, i wanted a list, to review, now & then.Hence, this is not verbatim. It has only the key points i wanted. The key idea is it would feel easy on my eyes to read this here. That is all.
 
 Everyone is encouraged to read the spec and gain as much insight from it as they can.
 
