@@ -87,11 +87,17 @@ var c = new Coffee('Pike', 'Whole Milk', '2 Spoons');
 c instanceof Coffee //Should be true
 ```
 
-This code block could be anything. By anything meaning, pertaining to a certain language.
+This code block could be anything. 
+
+By anything meaning, pertaining to a certain language.
+
+Here we have used JavaScript as an example.
 
 Languages such as `ruby`, `perl`, 'python`, `elixir` all have similar tools.
 
 They could be simple called `shell` or an `interactive shell` or more often a `REPL (short for Read-Evaluate-Print-Loop)`.
+
+You could type in some ruby code in the ruby shell.
 
 Language elements can tested, when in doubt. 
 
@@ -151,7 +157,19 @@ We do not need to install any special language tools. Like we need to in other l
 
 The word ubiquitous truly stands.
 
+#### Online playgrounds
+
+Sometime later, people just built online tools to allow people to quickly build experimental code.
+
+Tools such as www.jsfiddle.net, https://jsbin.com, https://codepen.io/
+
+These essentially let you do the same except that they are online.
+
+And an interesting feature is you could save your experiments online.
+
 #### node
+
+Then, node came along!
 
 node as a program has to be downloaded and installed.
 
@@ -159,13 +177,43 @@ It can be run at the Operating System shell, as such
 
 ```sh
 $ node
+> 1 + 1
+2
+> Object.
 ```
 
-Simply running node, starts the node's `repl`.
+Simply running node, without any arguments, starts the node's `repl`.
+
 And you can type in JavaScript as you could inside the console of a browser.
 
-node accepts arguments. 
+node also accepts arguments. 
 
 The first argument should be a file that has JavaScript in it.
 
-node 
+And any other arguments after the program file are treated as arguments for the program itself.
+
+But the biggest thing is 
+
+> node acts as a repl when no arguments are provided.
+
+
+node repl feels more like a traditional shell as it runs at the command line.
+
+##### Differences between node and Dev tools console
+
+The biggest differences are based on the environment itself.
+
+Each environment exposes the details of the environment to the user.
+
+Hence in the browser, `window` would yield the window object and on node `global` would 
+yield the global object.
+
+These are unique to the environment and would not be available on the other.
+
+So a `window` in node would be a ReferenceError and a `global` in browser would be too.
+
+So, inside node, you could use the `require()` function to require modules, as it would be available.
+
+The browsers would also provide auto-completion, something very convenient.
+
+
