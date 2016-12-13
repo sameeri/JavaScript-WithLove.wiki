@@ -140,9 +140,32 @@ It is magical and it is an important tool in a web developer's toolbox.
 Since browsers are the most common programs that people use (may be the most, too),
 anyone can type in JavaScript and quickly learn the constructs.
 
+Also cool is that we can work with the objects of the browser such as window, document,
+the XmlHttpRequest and so on.
+
+That is we have complete access to the environment as well.
+
+Thus really making it an indispensable tool.
+
 We do not need to install any special language tools. Like we need to in other languages.
 
 The word ubiquitous truly stands.
 
 #### node
 
+node as a program has to be downloaded and installed.
+
+It can be run at the Operating System shell, as such
+
+```sh
+$ node
+```
+
+Simply running node, starts the node's `repl`.
+And you can type in JavaScript as you could inside the console of a browser.
+
+node accepts arguments. 
+
+The first argument should be a file that has JavaScript in it.
+
+node 
