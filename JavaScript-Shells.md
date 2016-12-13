@@ -83,10 +83,31 @@ function Coffee(roast, cream, sugar){
   this.cream = cream;
   this.sugar = sugar;
 }
-var 
+var c = new Coffee('Pike', 'Whole Milk', '2 Spoons');
+c instanceof Coffee //Should be true
 ```
 
-A JavaScript shell is a program that you can use to type in JavaScript commands.
+This code block could be anything. By anything meaning, pertaining to a certain language.
+
+Languages such as `ruby`, `perl`, 'python`, `elixir` all have similar tools.
+
+They could be simple called `shell` or an `interactive shell` or more often a `REPL (short for Read-Evaluate-Print-Loop)`.
+
+Language elements can tested, when in doubt. It becomes a neat little laboratory. 
+
+These tools are possible because the way these languages work is a little different than traditional languages.
+
+You do not need to create a file, type code in, compile it and then run it. To see your code in action.
+
+The language execution methods are different for each language. 
+
+Thus enabling such tools to be available for some and absent for others.
+
+### The various JavaScript shells
+
+Just as other language shells, a JavaScript shell is a program that you can use to type in JavaScript commands.
 
 You can type in JavaScript language constructs and observe the behavior of the language.
+
+Initially, people had been using html and the `script` tag to include JavaScript inline or as a separate file.
 
