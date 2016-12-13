@@ -93,7 +93,9 @@ Languages such as `ruby`, `perl`, 'python`, `elixir` all have similar tools.
 
 They could be simple called `shell` or an `interactive shell` or more often a `REPL (short for Read-Evaluate-Print-Loop)`.
 
-Language elements can tested, when in doubt. It becomes a neat little laboratory. 
+Language elements can tested, when in doubt. 
+
+It becomes a neat little laboratory. 
 
 These tools are possible because the way these languages work is a little different than traditional languages.
 
@@ -105,9 +107,42 @@ Thus enabling such tools to be available for some and absent for others.
 
 ### The various JavaScript shells
 
+#### console tab, Developer tools
+
 Just as other language shells, a JavaScript shell is a program that you can use to type in JavaScript commands.
 
 You can type in JavaScript language constructs and observe the behavior of the language.
 
 Initially, people had been using html and the `script` tag to include JavaScript inline or as a separate file.
+
+And only so could one observe the nature of the language.
+
+Inside the browser.
+
+Then came along a tool inside Firefox - `Firebug`.
+
+Firebug was a Firefox extension.
+
+It let people play with JavaScript and observe the environment.
+
+It was a neat thing because nothing like that existed previously.
+
+And it became a super hit among developers.
+
+All vendors started to then implement this idea in their browsers.
+
+And the `Developer tools` are now taken for granted.
+
+You open up Dev tools, hit the `console` tab and start playing away.
+
+It is magical and it is an important tool in a web developer's toolbox.
+
+Since browsers are the most common programs that people use (may be the most, too),
+anyone can type in JavaScript and quickly learn the constructs.
+
+We do not need to install any special language tools. Like we need to in other languages.
+
+The word ubiquitous truly stands.
+
+#### node
 
