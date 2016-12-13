@@ -1,0 +1,92 @@
+### Initial thoughts
+
+Oh My Goodness!!
+
+Another concept in the making?
+
+Another new thing to learn?
+
+Adding fatigue to my already existing fatigue?
+
+What is going on with these people on the internet?
+
+People are crazy!!!
+
+These might be the emotions you might experience if you have never heard of a JavaScript Shell.
+
+But, honestly, it is very important to know that these shells exist.
+
+And they help us in understanding JavaScript a little better.
+
+### What's a shell?
+
+Let us step away from the world of JavaScript.
+
+And step into the world of Operating Systems.
+
+And we all revere the `Shell`.
+
+In all its holiness.
+
+A shell is an interaction medium for the user. He/She can interact with the operating system using the shell. And perform operations by issuing commands. It is a textual interface and so people type in the name of the command. A prompt is presented to the user to type in the next commands. Each command can be thought of as a program. Some of these commands can be sitting as an executable file on the disk. Or sometimes, they could be a part of the shell itself. Whatever it is, the command name is sought as an input. A search is made and if such a command exists, the shell tries to execute the command.
+
+Shells have existed in the majority of the operating systems, as a text interface was first conceived and was the only way to interact with the OS and then only we had the notion of a graphical interface.
+
+`bash`, `cmd`, `terminal`, whatever you want to call it, based on the OS you are using, they essentially disembark the same responsibility.
+
+* Present a prompt
+* Let user type in a command
+* Find the command
+* Execute it
+* If command not found, throw an error
+
+For example, out of immediate interest a user might want to list out the contents of the present directory he/she is in and might issue a command `ls` or a `dir` (on Windows). The necessity of the task at hand dictates the command to be used.
+
+And the command is executed and it responds in whatever way it is supposed to. Such as displaying the contents of the current directory.
+
+```sh
+sameeri@smarryboyina MINGW32 /c/sameeri/adventures
+$ ls                                              
+v8/                                               
+```
+
+Also shells are `closest` to the user in terms of interaction.
+
+Shells also provide certain programming constructs to enable grouping of commands and automating a complex task. It allows for repetition and more.
+
+Thus shells are very powerful tools when it comes to the Operating System.
+
+And it is very essential for any serious developer/engineer to work with a shell on a daily basis.
+
+### Languages Shells
+
+Certain programming languages, owing to their nature, provide language shells.
+
+These languages shells are programs that act like a shell themselves. 
+
+Except for the fact that you can type language commands, instead of program names.
+
+Why is it useful?
+
+Well, you can quickly play with little elements/constructs of the language without writing heavy programs,
+and focus on something very simple.
+
+For example you can type in a JS code snippet and observe it in action.
+
+Say, you were trying to understand the `instanceof` operator. 
+
+You can type in a constructor function and create instances of the constructor function and ask whether an object is an instanceof the constructor function or not.
+
+```js
+function Coffee(roast, cream, sugar){
+  this.roast = roast;
+  this.cream = cream;
+  this.sugar = sugar;
+}
+var 
+```
+
+A JavaScript shell is a program that you can use to type in JavaScript commands.
+
+You can type in JavaScript language constructs and observe the behavior of the language.
+
