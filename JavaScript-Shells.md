@@ -1,4 +1,4 @@
-### Initial thoughts
+### Initial thoughts of the uninitiated
 
 Oh My Goodness!!
 
@@ -16,7 +16,7 @@ These might be the emotions you might experience if you have never heard of a Ja
 
 But, honestly, it is very important to know that these shells exist.
 
-And they help us in understanding JavaScript a little better.
+And that, they help us in understanding JavaScript a little better. And add a little more fun.
 
 ### What's a shell?
 
@@ -216,4 +216,87 @@ So, inside node, you could use the `require()` function to require modules, as i
 
 The browsers would also provide auto-completion, something very convenient.
 
+### mongo
 
+mongodb is an open source document store. Its a NoSql database.
+
+When we download an install mongo, we have a lot of binary execution units that come along.
+
+One of them is the mongo shell.
+
+It lets us connect to mongo databases on the local machine or on a remote server.
+
+But what is neat about the mongo shell is it is also a JavaScript shell under the covers.
+
+You can type in JavaScript and work with code as in any other shell.
+
+Assuming the local mongo server is running,
+
+```sh
+C:\Program Files (x86)\Microsoft Visual Studio 14.0>mongo
+2016-12-13T15:19:23.228-0600 I CONTROL  [main] Hotfix KB2731284 or later update
+is not installed, will zero-out data files
+MongoDB shell version: 3.2.1
+connecting to: test
+> ['apples', 'grapes', 'bananas'].reverse()
+[ "bananas", "grapes", "apples" ]
+>
+```
+
+### js
+
+A little less known shell is the `JavaScript shell` or simply `JS`.
+
+It is provided by Mozilla with its JS Engine implementation, SpiderMonkey.
+
+https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey/Introduction_to_the_JavaScript_shell
+ 
+You can obtain the `js` shell by downloading a binary from the Nightly builds or by building SpiderMonkey.
+
+And the you can run the program at the command line, interactively.
+
+```sh
+c:\sameeri\adventures\jsshell-win64>js
+js> "Hello World".length
+11
+js>
+
+```
+
+### d8
+
+`d8` on the other hand is provided with Google's JS Engine implementation, V8.
+
+However there is only one way you can get d8. By building the source code.
+
+No binaries here.
+
+If you have successfully built V8, then you can run `d8`, as you would have `js`.
+
+```sh
+c:\sameeri\adventures\v8\build\Debug>d8
+V8 version 5.7.0 (candidate)
+d8> var o = {'name': 'value'}
+undefined
+d8> o
+{name: "value"}
+d8> o.name
+"value"
+d8>
+```
+ 
+### In summary
+
+What do the JS shells teach us?
+
+That a JavaScript Engine is acting behind the scenes. 
+
+We can access the tool to quickly test out some code.
+
+And that each tool exposes its own environment & associated objects, functions and constructs to the user.
+
+You might have come across something similar with JavaScript or any other progamming language.
+
+The principal idea among all these language shells remains the same.
+
+Since we have a variety of JavaScript Engine implementations and since other tools embed one of these inside them, we are all exposed to the same idea in many different ways.
