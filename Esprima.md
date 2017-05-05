@@ -24,6 +24,26 @@ And why should we think of code as data?
 
 These thoughts led me to meditate a little.
 
+### What is Source code?
+
+Code or Source code is just text.
+
+You have a problem.
+
+You have a language.
+
+You use the language constructs that the language has provided you with to solve the problem.
+
+You express the solution for the problem in a simple text file.
+
+Anyone who understands the language can look at your program, read it and may be understand it.
+
+If someone who does not understand the problem, the context or the language and look at the contents of the file, they are probably not going to understand whats happening.
+
+
+
+an implementation of a problem 
+
 ### A problem at work
 
 Susan had a great day at work.
